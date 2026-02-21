@@ -1,0 +1,12 @@
+services:
+  api:
+    build: ./ProyectoDevops-API
+    ports:
+      - "5000:5000"
+
+  front:
+    build: ./ProyectoDevops-front
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
