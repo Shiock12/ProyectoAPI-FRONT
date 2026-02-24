@@ -1,11 +1,11 @@
 services:
   api:
-    build: ./ProyectoDevops-API
+    build: ./API
     ports:
       - "5000:5000"
 
   front:
-    build: ./ProyectoDevops-front
+    build: ./frontend
     ports:
       - "8080:80"
     depends_on:
